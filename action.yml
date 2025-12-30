@@ -1,0 +1,26 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'Commit Message Linter'
+description: 'Lints commit messages against a regex pattern.'
+author: 'Anzul Aqeel'
+inputs:
+  token:
+    description: 'GitHub Token'
+    required: true
+    default: '${{ github.token }}'
+  pattern:
+    description: 'Regex pattern'
+    required: false
+    default: '^(feat|fix|docs|style|refactor|test|chore): .+'
+  failure_message:
+    description: 'Failure message'
+    required: false
+    default: 'Invalid commit message format.'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'git-commit'
+  color: 'red'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
